@@ -1,5 +1,9 @@
-import 'package:lab_rpg_kuksova/lab_rpg_kuksova.dart' as lab_rpg_kuksova;
+import 'package:lab_rpg_kuksova/battle.dart';
+import 'package:lab_rpg_kuksova/characters.dart';
 
-void main(List<String> arguments) {
-  print('Hello world: ${lab_rpg_kuksova.calculate()}!');
+void main() {
+  Warrior player = Warrior(name: 'Ультра Герой Голубь');
+  Mage enemy = Mage(name: 'Дворовой кот');
+
+  battle(player, enemy);
 }
